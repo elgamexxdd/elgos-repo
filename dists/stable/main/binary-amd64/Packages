@@ -1,12 +1,12 @@
 Package: elgos-core
-Version: 1.3.0
+Version: 1.4.0
 Architecture: all
 Maintainer: elgamex
 Depends: gdm3, kali-themes-common, plymouth, python3-gi, gir1.2-gtk-3.0
-Filename: pool/main/elgos-core_1.3.0_all.deb
-Size: 19978008
-MD5sum: ff0d34ba25c438b82b4044bb9229564a
-SHA1: ae0d79d17fa7d5cda9c18ce68e313161335d3a6a
-SHA256: 5af98ccdf47468c8edf169823f5b226ba5483446a9a4cee7c1b229eae860c631
+Filename: pool/main/elgos-core_1.4.0_all.deb
+Size: 19979436
+MD5sum: fa0eeb64de5d15c16dafc14475d88626
+SHA1: c32d90842007c95526dc190fbf3fe8a7417a3579
+SHA256: 213a60712d7ec1f3683a247a34982a42030223f7b2c99ef1fca5fe1791a470d0
 Description: ElgOS 1.3.0 Kontrol Merkezi, Kurulum Sihirbazi, Plymouth Acilis Animasyonu ve Mor Tema
 
