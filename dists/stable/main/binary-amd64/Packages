@@ -4,8 +4,8 @@ Architecture: all
 Maintainer: elgamex
 Filename: pool/main/elgos-core_1.1.0_all.deb
 Size: 16216740
-MD5sum: 4426a00076929fd51cab9d930615356c
-SHA1: c86d8609e147e1258e2dd9b0256afcb601261af8
-SHA256: b73311279ce89df98e8da01f21b6221676528ca6ad2c0e25b463b439dd230a1e
+MD5sum: 9fdd9436b08f626261e6667a53577a19
+SHA1: c8ec5ac4b82893ee7bea034857ac0b4bf545664e
+SHA256: 15102f88860b18ac14b6522ef5c1560e7e973761042b5843761d17a7604185ae
 Description: ElgOS 1.1 cekirdek kimligi, tema yamasi ve OTA guncelleme yoneticisi
 
