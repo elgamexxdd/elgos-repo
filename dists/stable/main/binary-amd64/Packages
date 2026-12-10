@@ -4,9 +4,9 @@ Architecture: all
 Maintainer: elgamex
 Depends: gdm3
 Filename: pool/main/elgos-core_1.2.0_all.deb
-Size: 20611828
-MD5sum: 965b039abeff3c18b7cb268a0e2f4d55
-SHA1: 4519529f63f8349d40830bbc34190783dc4baa64
-SHA256: 33dd5a97e180ab86a49b734a839aa5b086f3e337189d4e26d3d16d190e4d0767
+Size: 20612792
+MD5sum: d71bf13d316d02553cb616600e14be51
+SHA1: 6d1bded20c10dc47bbb15c2a7e00e27e4b8bccaf
+SHA256: b5f184359ff4123ffb03e69ff7874391a9f178c634a0b09069639406095a5747
 Description: ElgOS 1.2 mor tema paketi, GDM3 giris ekrani, ozel panel ikonu ve mor GRUB temasi
 
