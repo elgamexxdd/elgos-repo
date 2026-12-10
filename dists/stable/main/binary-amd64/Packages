@@ -2,11 +2,11 @@ Package: elgos-core
 Version: 1.2.1
 Architecture: all
 Maintainer: elgamex
-Depends: gdm3
+Depends: gdm3, kali-themes-common, adw-gtk3
 Filename: pool/main/elgos-core_1.2.1_all.deb
-Size: 20612668
-MD5sum: 9485dd56b61188639781f07e259e8c6c
-SHA1: f48f0996ee8cdac978ac3e18a82c26e26290b62f
-SHA256: eee4ec1890631b31ebbec29c9f752587636d12c6c95bc501e8b46a951ce636b1
+Size: 19974176
+MD5sum: 59c368d645e24f3778cd1bd622d0cea0
+SHA1: abb063b2fd7a134ed3aadfcb3096f3cd3cbf0188
+SHA256: 161ba7f6688e3196066f5f415481ebc655a11fa33080b4f15ae21056c7a0e5f7
 Description: ElgOS 1.2.1 mor tema, GNOME giris ekrani, ozel logo ve OTA guncelleme sistemi
 
