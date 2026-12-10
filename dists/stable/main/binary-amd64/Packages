@@ -1,11 +1,11 @@
 Package: elgos-core
-Version: 1.1.0
+Version: 1.2.0
 Architecture: all
 Maintainer: elgamex
-Filename: pool/main/elgos-core_1.1.0_all.deb
-Size: 16216740
-MD5sum: 9fdd9436b08f626261e6667a53577a19
-SHA1: c8ec5ac4b82893ee7bea034857ac0b4bf545664e
-SHA256: 15102f88860b18ac14b6522ef5c1560e7e973761042b5843761d17a7604185ae
+Filename: pool/main/elgos-core_1.2.0_all.deb
+Size: 16216844
+MD5sum: a2cca4bedba46178ae18569293c9a910
+SHA1: 08a2654a4e168838fd817d4c8190251e85d23242
+SHA256: 99c77e9682d321b8bc6f3a852b41a00fcc70fdcd9d166abbc2af8aabc4b2b836
 Description: ElgOS 1.1 cekirdek kimligi, tema yamasi ve OTA guncelleme yoneticisi
 
