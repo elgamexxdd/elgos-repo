@@ -3,10 +3,10 @@ Version: 2.0.0
 Architecture: all
 Maintainer: elgamex
 Depends: gdm3, kali-themes-common, plymouth, python3-gi, gir1.2-gtk-3.0, squashfs-tools, xorriso
-Filename: pool/main/elgos-core_2.1.1_all.deb
-Size: 19984720
-MD5sum: aa1f6d67af9946a7aca5ae3aa12b2b11
-SHA1: b42d456a5aa9596212f479467aac2d9f5e952db0
-SHA256: ab3d2f04e970838b7f2a3b8cd645d59232b4393e46fc9a68efd6212821d8a8c7
+Filename: pool/main/elgos-core_2.1.2_all.deb
+Size: 19985692
+MD5sum: 126da3db04b8e57843f051db7856323c
+SHA1: c8955e3633d9cff96f72c6a482ea888cff0d79f9
+SHA256: 31294b5047829a784a0532187fe02d1d9c1f3bbe8e0c564b3fc178efbb3c0406
 Description: ElgOS 2.0.0 Magaza v2.0, 4 Sekmeli Kontrol Merkezi, Oyun Modu ve ISO Olusturucu
 
