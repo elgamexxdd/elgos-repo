@@ -4,9 +4,9 @@ Architecture: all
 Maintainer: elgamex
 Depends: gdm3, kali-themes-common, plymouth, python3-gi, gir1.2-gtk-3.0
 Filename: pool/main/elgos-core_2.3.0_all.deb
-Size: 19988120
-MD5sum: eec4473f7af1e0588b7f894f761f17fb
-SHA1: b523ce1570c49caf7b5a9668c4c1fddfcd5d1f27
-SHA256: 199a0ac345fa488ad65dd4f5ba4e92cc59fb48894295555cb523b84ed5763859
+Size: 19988384
+MD5sum: e2a92dbea1b23af91752cf321fe272b7
+SHA1: 1b3ad5ac78a737b2a6b65c1f5cba14906a62882b
+SHA256: f959ff30f9c13f371df7264d3d9195d92c7f46fdae1286c999081b7f333dbff9
 Description: ElgOS 1.3.0 Kontrol Merkezi, Kurulum Sihirbazi, Plymouth Acilis Animasyonu ve Mor Tema
 
