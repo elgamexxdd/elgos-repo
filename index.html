@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElgOS 2.0 — Purple Core Linux Dağıtımı</title>
+  <style>
+    :root {
+      --bg: #070709;
+      --surface: #111116;
+      --border: #2e1065;
+      --purple: #9333ea;
+      --purple-light: #c084fc;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #1e0b36 0%, var(--bg) 52%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--purple-light); text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 22px 0; border-bottom: 1px solid rgba(147, 51, 234, 0.25);
+    }
+    .brand { font-size: 1.4rem; font-weight: 800; letter-spacing: 0.5px; }
+    .brand span { color: var(--purple-light); }
+    .nav-links a { margin-left: 24px; color: var(--muted); font-size: 0.95rem; }
+    .nav-links a:hover { color: #fff; }
+    .hero { text-align: center; padding: 72px 0 56px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(147, 51, 234, 0.16); border: 1px solid var(--purple);
+      color: var(--purple-light); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+    }
+    h1 { font-size: 3rem; font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+    .hero p { color: var(--muted); max-width: 640px; margin: 0 auto 32px; font-size: 1.1rem; }
+    .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      padding: 13px 26px; border-radius: 10px; font-weight: 700; font-size: 0.98rem;
+      transition: 0.2s; cursor: pointer; display: inline-block;
+    }
+    .btn-primary { background: var(--purple); color: #fff; box-shadow: 0 8px 28px rgba(147, 51, 234, 0.35); }
+    .btn-primary:hover { background: #a855f7; transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid #3f3f46; }
+    .btn-secondary:hover { border-color: var(--purple); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 40px 0; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px;
+    }
+    .card h3 { color: var(--purple-light); margin-bottom: 8px; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    section { padding: 44px 0; }
+    h2 { font-size: 1.8rem; margin-bottom: 18px; }
+    .code-box {
+      background: #050507; border: 1px solid var(--border); border-radius: 10px;
+      padding: 16px; font-family: monospace; font-size: 0.9rem; color: #e9d5ff;
+      overflow-x: auto; margin-top: 10px;
+    }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
+    th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid #1f1f26; font-size: 0.93rem; }
+    th { background: #16121e; color: var(--purple-light); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    .tag { padding: 3px 9px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; background: #2e1065; color: #e9d5ff; }
+    footer { text-align: center; padding: 36px 0; color: var(--muted); font-size: 0.88rem; border-top: 1px solid #18181b; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">◆ Elg<span>OS</span></div>
+      <div class="nav-links">
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#indir">OTA Kurulum</a>
+        <a href="#arsiv">Sürüm Arşivi</a>
+        <a href="https://github.com/elgamexxdd/elgos-repo" target="_blank">GitHub</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="pill">YENİ SÜRÜM • ELGOS 2.0.0 PURPLE CORE</div>
+      <h1>Hızlı, Koyu-Mor ve Tamamen<br/>Kişiselleştirilmiş Linux Deneyimi</h1>
+      <p>Debian / Kali tabanı üzerine inşa edilmiş; 4 sekmeli Kontrol Merkezi, kategorili ElgOS Mağaza v2.0, Oyun Modu ve tek tıkla OTA güncelleme sistemine sahip modern işletim sistemi.</p>
+      <div class="cta-group">
+        <a href="https://github.com/elgamexxdd/elgos-repo/releases/latest" class="btn btn-primary">↓ ElgOS 2.0.0 ISO İndir (64-Bit)</a>
+        <a href="#arsiv" class="btn btn-secondary">Önceki Sürümler</a>
+      </div>
+    </div>
+
+    <section id="ozellikler">
+      <h2>Öne Çıkan Özellikler</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>◆ ElgOS Mağaza v2.0</h3>
+          <p>Oyun, Geliştirme, Medya ve Sistem kategorileriyle Discord, Steam, Lutris, VS Code, Docker ve OBS Studio'yu tek tıkla kurun.</p>
+        </div>
+        <div class="card">
+          <h3>◆ Kontrol Merkezi v2.0</h3>
+          <p>Canlı CPU, RAM ve Disk göstergeleri, Oyun Modu anahtarı, duvar kağıdı seçici ve tek tıkla ayar yedekleme.</p>
+        </div>
+        <div class="card">
+          <h3>◆ Kurulabilir ISO Üretici</h3>
+          <p><code>elgos build-iso</code> komutuyla mevcut sisteminizi saniyeler içinde kendi kurulabilir Live ISO kalıbınıza dönüştürün.</p>
+        </div>
+        <div class="card">
+          <h3>◆ OTA Güncelleme Altyapısı</h3>
+          <p>GitHub deposundan otomatik sürüm denetimi ve yeniden başlatma sırasında çevrimdışı paket yükseltme.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="indir">
+      <h2>Mevcut Sisteme OTA Depo Kurulumu</h2>
+      <p style="color: var(--muted);">Halihazırda Debian veya Kali Linux kullanıyorsanız, ElgOS 2.0.0 çekirdek paketini tek komutla kurabilirsiniz:</p>
+      <div class="code-box">echo "deb [trusted=yes] https://elgamexxdd.github.io/elgos-repo stable main" | sudo tee /etc/apt/sources.list.d/elgos.list && sudo apt update && sudo apt install -y elgos-core</div>
+    </section>
+
+    <section id="arsiv">
+      <h2>Sürüm Arşivi (Son Sürüm & Önceki Sürümler)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Sürüm</th>
+            <th>Kod Adı</th>
+            <th>Yenilikler</th>
+            <th>Durum</th>
+            <th>İndirme</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ElgOS 2.0.0</strong></td>
+            <td>Purple Core</td>
+            <td>4 Sekmeli Kontrol Merkezi v2.0 (Canlı CPU/RAM/Disk), Kategorili ElgOS Mağaza v2.0</td>
+            <td><span class="tag">Son Sürüm</span></td>
+            <td><a href="https://github.com/elgamexxdd/elgos-repo/releases/tag/v2.0.0">ISO / DEB İndir</a></td>
+          </tr>
+          <tr>
+            <td><strong>ElgOS 1.5.0</strong></td>
+            <td>Purple Core</td>
+            <td>ElgOS Mağaza, Oyun Modu, Live ISO Oluşturucu ve Resmi Web Portalı</td>
+            <td>Arşiv</td>
+            <td><a href="https://github.com/elgamexxdd/elgos-repo/releases/tag/v1.5.0">Arşiv</a></td>
+          </tr>
+          <tr>
+            <td><strong>ElgOS 1.4.1</strong></td>
+            <td>Purple Core</td>
+            <td>Gelişmiş CLI (<code>info</code>, <code>boost</code>, <code>backup</code>, <code>-help</code>) ve 3 kartlı Kontrol Merkezi</td>
+            <td>Arşiv</td>
+            <td><a href="https://github.com/elgamexxdd/elgos-repo/releases/tag/v1.4.1">Arşiv</a></td>
+          </tr>
+          <tr>
+            <td><strong>ElgOS 1.3.0</strong></td>
+            <td>Purple Core</td>
+            <td>Plymouth özel siyah-mor açılış animasyonu ve İlk Kurulum Sihirbazı</td>
+            <td>Arşiv</td>
+            <td><a href="https://github.com/elgamexxdd/elgos-repo/releases/tag/v1.3.0">Arşiv</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      ElgOS Projesi • Geliştirici: <strong>elgamex</strong> • GitHub Pages & OTA Altyapısı ile barındırılmaktadır.
+    </footer>
+  </div>
+</body>
+</html>
