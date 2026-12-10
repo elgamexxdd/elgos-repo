@@ -5,8 +5,8 @@ Maintainer: elgamex
 Depends: gdm3, kali-themes-common
 Filename: pool/main/elgos-core_1.2.2_all.deb
 Size: 19974108
-MD5sum: f8452284c7a745f166cb9c6422481977
-SHA1: 924b80bcb29e54bbbceae26974b6cd823a003df1
-SHA256: e0a021438605354dc3ed70a70124321803318efd12454ff67ef05d882a8cf89f
+MD5sum: 008e2e65572e04057160f9bfb42123ff
+SHA1: eb9576d6083a66d17eec5c5afbb0563c0ae73092
+SHA256: 7fd214dc10a39fd5ebee3d740eeb8a02ff6ae7863e9164e609eb0a49635b10e7
 Description: ElgOS 1.2.1 Siyah-Mor tema, GNOME giris ekrani, ozel logo ve OTA guncelleme sistemi
 
